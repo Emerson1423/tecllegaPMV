@@ -1,0 +1,15 @@
+flowchart TD
+    INICIO(["El cliente pide un servicio en TecLlega"]) --> SOLICITADO["solicitado"]
+    SOLICITADO -->|"Administrador asigna a un técnico verificado"| ASIGNADO["asignado"]
+    SOLICITADO -->|"Cliente cancela (solo antes del diagnóstico)"| CANCELADO(["cancelado · no se cobra nada"])
+    ASIGNADO -->|"Cliente cancela"| CANCELADO
+    AGENDADO["agendado"]
+    ASIGNADO -->|"El técnico confirma la cita"| AGENDADO
+    AGENDADO -->|"Cliente cancela"| CANCELADO
+    AGENDADO -->|"El técnico revisa el equipo en casa"| DIAGNOSTICO["en_diagnostico"]
+    DIAGNOSTICO -->|"Hay reparación: cotización (mano de obra + repuestos)"| COTIZACION["cotizacion_enviada"]
+    DIAGNOSTICO -->|"Basta el servicio pactado, sin cotización"| TRABAJO["en_trabajo · pago retenido"]
+    COTIZACION -->|"El cliente APRUEBA"| TRABAJO
+    COTIZACION -->|"El cliente RECHAZA"| SINREPARACION(["cerrado_sin_reparacion · solo se cobra el servicio inicial"])
+    TRABAJO -->|"El técnico marca completado"| COMPLETADO(["completado · pago liberado"])
+    COMPLETADO --> CALIFICACION(["El cliente califica de 1 a 5 · el pago se libera al técnico"])

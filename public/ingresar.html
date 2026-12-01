@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ingresar · TecLlega</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tecllega.css">
+</head>
+<body>
+  <header class="cabecera" id="tl-cabecera"></header>
+
+  <main>
+    <div id="banner-conexion" class="banner banner-error banner-oculto" role="alert"></div>
+
+    <section class="panel-ingreso">
+      <div class="tarjeta">
+        <div class="pestanas" role="tablist">
+          <button class="pestana activa" id="pestana-entrar" role="tab" aria-selected="true">Entrar</button>
+          <button class="pestana" id="pestana-crear" role="tab" aria-selected="false">Crear cuenta</button>
+        </div>
+
+        <div id="error-formulario" class="error-formulario banner-oculto" role="alert"></div>
+
+        <form id="form-entrar" novalidate>
+          <div class="campo">
+            <label for="entrar-correo">Correo</label>
+            <input type="email" id="entrar-correo" autocomplete="email" placeholder="ana@gmail.com" required>
+          </div>
+          <div class="campo">
+            <label for="entrar-clave">Contraseña</label>
+            <input type="password" id="entrar-clave" autocomplete="current-password" placeholder="••••••••" required>
+          </div>
+          <button class="boton" type="submit" style="width:100%">Entrar</button>
+          <p class="campo-ayuda centro" style="margin-top:10px">¿Primera vez? Pestaña "Crear cuenta". Todo usuario nuevo entra como cliente.</p>
+        </form>
+
+        <form id="form-crear" hidden novalidate>
+          <div class="campo">
+            <label for="crear-nombre">Tu nombre</label>
+            <input type="text" id="crear-nombre" autocomplete="name" placeholder="Ana Martínez" required>
+          </div>
+          <div class="campo">
+            <label for="crear-correo">Correo</label>
+            <input type="email" id="crear-correo" autocomplete="email" placeholder="ana@gmail.com" required>
+          </div>
+          <div class="campo">
+            <label for="crear-telefono">Teléfono (opcional)</label>
+            <input type="tel" id="crear-telefono" autocomplete="tel" placeholder="7123-4567">
+          </div>
+          <div class="campo">
+            <label for="crear-clave">Contraseña (mínimo 8 caracteres)</label>
+            <input type="password" id="crear-clave" autocomplete="new-password" minlength="8" placeholder="••••••••" required>
+          </div>
+          <button class="boton" type="submit" style="width:100%">Crear mi cuenta</button>
+        </form>
+
+        <div id="zona-demo" class="selector-demo" hidden>
+          <h3>Modo feria: cambia de rol sin contraseñas</h3>
+          <p class="texto-suave texto-pequeno">Cuentas de demostración para ver la plataforma completa.</p>
+          <div class="cuentas-demo" id="cuentas-demo"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <span class="marca-nombre">Tec<span class="ll">Ll</span>ega</span> · Tu técnico llega. Tu problema se va.
+  </footer>
+
+  <script src="js/comun.js"></script>
+  <script src="js/ingresar.js"></script>
+</body>
+</html>

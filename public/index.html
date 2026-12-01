@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TecLlega · Tu técnico llega. Tu problema se va.</title>
+  <meta name="description" content="Técnicos verificados a domicilio en San Miguel, El Salvador. Computadoras, redes e impresoras con precio claro antes de cualquier reparación.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tecllega.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="cabecera-interna">
+      <a class="marca" href="index.html" aria-label="TecLlega inicio">
+        <svg viewBox="0 0 128 108" aria-hidden="true">
+          <path d="M64 14 L118 54 L10 54 Z" fill="#E71017"/>
+          <path d="M16 54 h96 v52 h-96 Z" fill="#E71017"/>
+          <path d="M52 70 h24 v36 h-24 Z" fill="#180002"/>
+          <rect x="26" y="62" width="26" height="15" rx="5" fill="#180002"/>
+          <rect x="76" y="62" width="26" height="15" rx="5" fill="#180002"/>
+          <rect x="50" y="66" width="28" height="5" rx="2" fill="#180002"/>
+          <path d="M20 46 C20 22 40 10 64 10 C88 10 108 22 108 46" stroke="#B7B7B7" stroke-width="7" fill="none" stroke-linecap="round"/>
+          <rect x="12" y="44" width="14" height="24" rx="7" fill="#B7B7B7"/>
+          <rect x="102" y="44" width="14" height="24" rx="7" fill="#B7B7B7"/>
+          <path d="M109 70 C109 84 98 90 88 90" stroke="#B7B7B7" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <circle cx="86" cy="90" r="5" fill="#B7B7B7"/>
+        </svg>
+        <span class="marca-nombre">Tec<span class="ll">Ll</span>ega</span>
+      </a>
+      <div class="cabecera-acciones">
+        <a class="boton boton-pequeno" href="ingresar.html">Ingresar</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div id="banner-conexion" class="banner banner-error banner-oculto" role="alert"></div>
+
+    <section class="hero">
+      <div class="logo-grande" aria-hidden="true">
+        <svg viewBox="0 0 128 108">
+          <path d="M64 14 L118 54 L10 54 Z" fill="#E71017"/>
+          <path d="M16 54 h96 v52 h-96 Z" fill="#E71017"/>
+          <path d="M52 70 h24 v36 h-24 Z" fill="#180002"/>
+          <rect x="26" y="62" width="26" height="15" rx="5" fill="#180002"/>
+          <rect x="76" y="62" width="26" height="15" rx="5" fill="#180002"/>
+          <rect x="50" y="66" width="28" height="5" rx="2" fill="#180002"/>
+          <path d="M20 46 C20 22 40 10 64 10 C88 10 108 22 108 46" stroke="#B7B7B7" stroke-width="7" fill="none" stroke-linecap="round"/>
+          <rect x="12" y="44" width="14" height="24" rx="7" fill="#B7B7B7"/>
+          <rect x="102" y="44" width="14" height="24" rx="7" fill="#B7B7B7"/>
+          <path d="M109 70 C109 84 98 90 88 90" stroke="#B7B7B7" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <circle cx="86" cy="90" r="5" fill="#B7B7B7"/>
+        </svg>
+      </div>
+      <h1 class="eslogan">Tu técnico llega.<br><span class="problema-se-va">Tu problema se va.</span></h1>
+      <p class="propuesta">
+        ¿La compu se cuelga? ¿El internet se corta? ¿La impresora hace sus cosas?
+        Pide un técnico verificado que llega a tu casa u oficina en San Miguel,
+        con precio claro <em>antes</em> de cualquier reparación.
+      </p>
+      <div class="hero-acciones">
+        <a class="boton" href="ingresar.html">Pedir un técnico</a>
+        <a class="boton boton-borde" href="#servicios">Ver precios</a>
+      </div>
+
+      <div class="garantias">
+        <div class="garantia">
+          <h3>Técnicos verificados</h3>
+          <p>Identidad y antecedentes revisados por nuestro equipo. Sabes a quién le abres la puerta.</p>
+        </div>
+        <div class="garantia">
+          <h3>Calificaciones reales</h3>
+          <p>Cada cliente califica de 1 a 5 al terminar. Los buenos destacan, los demás se van.</p>
+        </div>
+        <div class="garantia">
+          <h3>Precio claro antes</h3>
+          <p>Cotización antes de empezar. Si rechazas, solo se cobra la visita. Sin sorpresas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="servicios">
+      <div class="seccion-titulo">
+        <h2>Servicios y precios</h2>
+        <span class="texto-suave texto-pequeno">Precios fijos del piloto · sin tecnicismos</span>
+      </div>
+      <div id="catalogo" class="cuadricula cuadricula-3" aria-live="polite">
+        <div class="tarjeta texto-suave">Cargando el catálogo…</div>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="seccion-titulo">
+        <h2>¿Cómo funciona?</h2>
+        <span class="texto-suave texto-pequeno">Sigue tu pedido paso a paso con nuestra línea de progreso</span>
+      </div>
+      <div class="pasos">
+        <div class="paso">
+          <h3>Pides el servicio</h3>
+          <p>Elige del catálogo, cuenta qué le pasa a tu equipo, marca tu dirección y fecha. Toma 1 minuto.</p>
+        </div>
+        <div class="paso">
+          <h3>Llega tu técnico</h3>
+          <p>El administrador asigna un técnico verificado. Ves su nombre y cómo "llega" en la línea de progreso.</p>
+        </div>
+        <div class="paso">
+          <h3>Apruebas la cotización</h3>
+          <p>Si hay que reparar algo, recibes el detalle con mano de obra y repuestos. Tú decides.</p>
+        </div>
+        <div class="paso">
+          <h3>Pagas simulado y calificas</h3>
+          <p>El pago de prueba queda retenido hasta completar. Al final, califica de 1 a 5 estrellas.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <span class="marca-nombre">Tec<span class="ll">Ll</span>ega</span> · Técnicos a domicilio
+    <div class="texto-pequeno">Proyecto universitario de demostración · San Miguel, El Salvador · Los pagos son simulados, nunca pedimos datos de tarjeta.</div>
+  </footer>
+
+  <script src="js/comun.js"></script>
+  <script src="js/landing.js"></script>
+</body>
+</html>

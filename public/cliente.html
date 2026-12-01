@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi panel · TecLlega</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tecllega.css">
+</head>
+<body>
+  <header class="cabecera" id="tl-cabecera"></header>
+
+  <main>
+    <div id="banner-conexion" class="banner banner-error banner-oculto" role="alert"></div>
+
+    <div class="banner">
+      <strong>Pago simulado.</strong>
+      <span> Tu pago queda <em>retenido</em> hasta que el servicio se completa. Nunca pedimos datos de tarjeta.</span>
+    </div>
+
+    <section class="seccion" style="margin-top:12px">
+      <div class="seccion-titulo">
+        <h2>Mis pedidos</h2>
+        <span class="chip-actualizado" id="tl-actualizado"></span>
+        <button class="boton boton-pequeno" id="boton-nuevo-pedido" style="margin-left:auto">+ Nuevo pedido</button>
+      </div>
+
+      <div id="form-nuevo-pedido" class="tarjeta" hidden style="margin-bottom:18px">
+        <h3>Pedir un técnico</h3>
+        <div id="error-nuevo-pedido" class="error-formulario banner-oculto" role="alert"></div>
+        <form id="form-pedido" novalidate>
+          <div class="campo">
+            <label for="servicio">Servicio (precio fijo)</label>
+            <select id="servicio" required></select>
+          </div>
+          <div class="campo">
+            <label for="equipo">¿Qué equipo necesita ayuda?</label>
+            <input id="equipo" type="text" placeholder="Ej. Laptop HP, router TP-Link, impresora Epson" required>
+          </div>
+          <div class="campo">
+            <label for="falla">Cuéntanos qué le pasa</label>
+            <textarea id="falla" placeholder="Ej. se apaga sola, el internet se corta, no imprime…" required></textarea>
+          </div>
+          <div class="campo">
+            <label for="direccion">Dirección (San Miguel)</label>
+            <input id="direccion" type="text" placeholder="Ej. Res. El Trapiche, Pasaje 3 #45" required>
+          </div>
+          <div class="campo">
+            <label for="fecha">Fecha preferida</label>
+            <input id="fecha" type="date" required>
+            <span class="campo-ayuda">El técnico confirma la cita cuando lo asignamos.</span>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <button class="boton" type="submit">Pedir técnico</button>
+            <button class="boton boton-fantasma" type="button" id="cancelar-form">Cancelar</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="lista-pedidos" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <span class="marca-nombre">Tec<span class="ll">Ll</span>ega</span> · Tu técnico llega. Tu problema se va.
+  </footer>
+
+  <div id="modal-calificar" class="modal banner-oculto">
+    <div class="tarjeta" style="max-width:420px;width:100%">
+      <h3>Califica a tu técnico</h3>
+      <p class="texto-suave texto-pequeno" id="calificar-subtitulo"></p>
+      <div class="estrellas" id="estrellas"></div>
+      <div class="campo">
+        <label for="comentario">Comentario (opcional)</label>
+        <textarea id="comentario" placeholder="¿Cómo te fue? Ej. puntual, explicó todo claro…"></textarea>
+      </div>
+      <div style="display:flex;gap:10px">
+        <button class="boton" id="enviar-calificacion">Enviar calificación</button>
+        <button class="boton boton-fantasma" id="cerrar-calificar">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/comun.js"></script>
+  <script src="js/cliente.js"></script>
+</body>
+</html>

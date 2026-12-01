@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel del técnico · TecLlega</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tecllega.css">
+</head>
+<body>
+  <header class="cabecera" id="tl-cabecera"></header>
+
+  <main>
+    <div id="banner-conexion" class="banner banner-error banner-oculto" role="alert"></div>
+
+    <section class="seccion" style="margin-top:12px">
+      <div class="seccion-titulo">
+        <h2>Tus pedidos asignados</h2>
+        <span class="chip-actualizado" id="tl-actualizado"></span>
+      </div>
+      <p class="texto-suave texto-pequeno">
+        Solo ves los pedidos que el administrador te asignó. Confirma la cita, diagnostica,
+        y si hay que reparar algo, envía la cotización para que el cliente la apruebe.
+      </p>
+      <div id="lista-pedidos" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <span class="marca-nombre">Tec<span class="ll">Ll</span>ega</span> · Tu técnico llega. Tu problema se va.
+  </footer>
+
+  <script src="js/comun.js"></script>
+  <script src="js/tecnico.js"></script>
+</body>
+</html>

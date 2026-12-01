@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel del administrador · TecLlega</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tecllega.css">
+</head>
+<body>
+  <header class="cabecera" id="tl-cabecera"></header>
+
+  <main>
+    <div id="banner-conexion" class="banner banner-error banner-oculto" role="alert"></div>
+
+    <section class="seccion" style="margin-top:12px">
+      <div class="seccion-titulo">
+        <h2>Modo feria</h2>
+        <span class="chip-actualizado" id="tl-actualizado"></span>
+        <div style="margin-left:auto;display:flex;gap:8px;flex-wrap:wrap">
+          <a class="boton boton-borde boton-pequeno" href="proyeccion.html">Pantalla de proyección</a>
+          <button class="boton boton-borde boton-pequeno" id="sembrar-demo">Cargar datos de demostración</button>
+          <button class="boton boton-peligroso boton-pequeno" id="reiniciar-demo">Reiniciar demo</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" style="margin-top:8px">
+      <div class="seccion-titulo">
+        <h2>KPIs en vivo</h2>
+        <span class="texto-suave texto-pequeno">Leídos de las vistas de la base de datos</span>
+      </div>
+      <div class="kpis" id="kpis">
+        <div class="kpi"><h3>Minutos promedio hasta asignar</h3><div class="valor">…</div><div class="detalle">creado_en → asignado_en</div></div>
+        <div class="kpi"><h3>Cotizaciones aprobadas</h3><div class="valor">…</div><div class="detalle">aprobadas / enviadas</div></div>
+        <div class="kpi"><h3>Pedidos por estado</h3><div class="valor">…</div><div class="detalle">distribución actual</div></div>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="seccion-titulo">
+        <h2>Pedidos</h2>
+        <span class="texto-suave texto-pequeno">Asigna técnicos verificados a los pedidos solicitados</span>
+      </div>
+      <div id="lista-pedidos" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <span class="marca-nombre">Tec<span class="ll">Ll</span>ega</span> · Tu técnico llega. Tu problema se va.
+  </footer>
+
+  <script src="js/comun.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

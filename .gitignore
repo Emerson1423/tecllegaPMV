@@ -1,0 +1,18 @@
+# Claves y datos que NUNCA se suben al repositorio
+.env
+.env.local
+.env.production
+
+# Datos locales del modo desarrollo (MODO_LOCAL=1)
+.datos_locales/
+
+# Dependencias
+node_modules/
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+docs/*.docx

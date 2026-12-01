@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyección en vivo · TecLlega</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tecllega.css">
+</head>
+<body>
+  <header class="cabecera" id="tl-cabecera"></header>
+
+  <main class="proyeccion">
+    <div id="banner-conexion" class="banner banner-error banner-oculto" role="alert"></div>
+
+    <section class="seccion" style="margin-top:12px">
+      <div class="seccion-titulo">
+        <h2>Pantalla de proyección</h2>
+        <span class="texto-suave texto-pequeno">Texto grande para el proyector de la feria · se actualiza solo</span>
+      </div>
+      <div class="selector-proyeccion tarjeta" style="margin-bottom:18px">
+        <div class="campo" style="flex:1;min-width:240px;margin-bottom:0">
+          <label for="elegir-pedido">Elige el pedido a proyectar</label>
+          <select id="elegir-pedido"></select>
+        </div>
+        <span class="texto-suave texto-pequeno">Consejo: usa F11 para pantalla completa.</span>
+      </div>
+
+      <div id="vista-pedido" class="tarjeta" style="padding:26px">
+        <div class="texto-suave">Cargando pedidos…</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/comun.js"></script>
+  <script src="js/proyeccion.js"></script>
+</body>
+</html>
